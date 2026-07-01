@@ -1,2 +1,2 @@
 # Git-GitHub
-Auther - Nazahat Shah
+Auther - Nazahat Shah (Git & GitHub)
